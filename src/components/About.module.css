@@ -1,0 +1,80 @@
+.about {
+  padding: 30px 0;
+  background: #020617;
+  position: relative;
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+}
+
+.imageSide {
+  flex: 1;
+  position: relative;
+  height: 500px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+}
+
+.contentSide {
+  flex: 1;
+}
+
+.tagline {
+  color: #f59e0b;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+.text {
+  color: #94a3b8;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.stats {
+  display: flex;
+  gap: 3rem;
+  margin-top: 3rem;
+}
+
+.statItem {
+  display: flex;
+  flex-direction: column;
+}
+
+.statValue {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #fff;
+}
+
+.statLabel {
+  color: #94a3b8;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+@media (max-width: 968px) {
+  .flex {
+    flex-direction: column;
+    gap: 3rem;
+  }
+  .imageSide {
+    width: 100%;
+    height: 350px;
+  }
+}
