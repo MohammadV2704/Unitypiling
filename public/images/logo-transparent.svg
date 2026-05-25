@@ -1,0 +1,32 @@
+<svg width="512" height="512" viewBox="30 0 452 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logo-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF" />
+      <stop offset="100%" stop-color="#1E3A8A" />
+    </linearGradient>
+  </defs>
+
+  <g>
+    <!-- Base -->
+    <rect x="50" y="450" width="412" height="30" fill="url(#logo-gradient)" />
+    
+    <!-- Arch Top -->
+    <path d="M70,160 C180,60 332,60 442,160 L442,120 C332,20 180,20 70,120 Z" fill="url(#logo-gradient)" />
+
+    <!-- Outer Pillars -->
+    <rect x="70" y="140" width="40" height="310" fill="url(#logo-gradient)" />
+    <rect x="402" y="140" width="40" height="310" fill="url(#logo-gradient)" />
+
+    <!-- U Shape Inner Pillars -->
+    <rect x="140" y="115" width="40" height="220" fill="url(#logo-gradient)" />
+    <rect x="332" y="115" width="40" height="220" fill="url(#logo-gradient)" />
+    <rect x="236" y="115" width="40" height="335" fill="url(#logo-gradient)" />
+
+    <!-- U Curve at bottom -->
+    <path d="M140,335 C140,430 372,430 372,335 L332,335 C332,390 180,390 180,335 Z" fill="url(#logo-gradient)" />
+    
+    <!-- Inner lines extended down -->
+    <rect x="140" y="375" width="40" height="75" fill="url(#logo-gradient)" />
+    <rect x="332" y="375" width="40" height="75" fill="url(#logo-gradient)" />
+  </g>
+</svg>

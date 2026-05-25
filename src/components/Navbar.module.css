@@ -58,7 +58,7 @@
 .mobileToggle {
   display: none;
   background: none;
-  border: none;
+  border: none; 
   color: #fff;
   font-size: 1.5rem;
   cursor: pointer;

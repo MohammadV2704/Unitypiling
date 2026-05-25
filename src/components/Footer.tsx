@@ -46,7 +46,7 @@ const Footer = () => {
 
         {/* Bottom Bar */}
         <div className={styles.bottom}>
-          <p>&copy; {new Date().getFullYear()} Unity Pilling. All Rights Reserved.</p>
+          <p>&copy; Unity Pilling. All Rights Reserved.</p>
           <div className={styles.socials}>
             <a 
               href="https://wa.me/918250063882" 
